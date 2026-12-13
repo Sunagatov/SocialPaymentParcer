@@ -2,6 +2,8 @@
 
 A Java command-line utility that sums payment amounts by social number.
 
+> **Historical example · 2020.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+
 <p>
   <a href="https://buymeacoffee.com/lucky_1uck">
     <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
@@ -49,13 +51,3 @@ decimal places.
 The [original Russian task](readme.txt) asks for processing input and output
 larger than memory. The current implementation covers the aggregation exercise;
 it does not implement disk-backed aggregation for an unbounded number of keys.
-
-## ☕ Support the project
-
-If this project helps you learn or build, you can support its development.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
