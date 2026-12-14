@@ -49,5 +49,5 @@ numbers. Amounts currently use `Double`, and output is not formatted to two
 decimal places.
 
 The [original Russian task](readme.txt) asks for processing input and output
-larger than memory. The current implementation covers the aggregation exercise;
-it does not implement disk-backed aggregation for an unbounded number of keys.
+larger than memory. The current implementation requires enough
+memory for the distinct social numbers and their totals.
