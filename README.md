@@ -12,6 +12,9 @@
     <a href="pom.xml"><img alt="Maven" src="https://img.shields.io/badge/Maven-245CA6?style=flat-square"></a>
   </p>
   <p>
+    <a href="https://github.com/Sunagatov/SocialPaymentParcer/releases/latest"><img src="https://img.shields.io/github/v/release/Sunagatov/SocialPaymentParcer?style=flat-square&amp;logo=github&amp;label=Release" alt="Latest release"></a>
+  </p>
+  <p>
     <a href="https://buymeacoffee.com/lucky_1uck">
       <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
     </a>
@@ -19,6 +22,14 @@
 </div>
 
 > 🕰️ **2020 project.** The instructions use the original toolchain. Use an isolated local environment.
+
+<a name="release-files"></a>
+
+## 📦 Release downloads
+
+[Download the JAR](https://github.com/Sunagatov/SocialPaymentParcer/releases/download/v2026.12.15/SocialPaymentParcer-2026.12.15.jar) · [Release notes](https://github.com/Sunagatov/SocialPaymentParcer/releases/latest) · [SHA256SUMS](https://github.com/Sunagatov/SocialPaymentParcer/releases/download/v2026.12.15/SHA256SUMS)
+
+Run `java -jar SocialPaymentParcer-2026.12.15.jar input.txt output.txt ";"` with Java 8. Use synthetic data. The three sample records produced two totals of 24 and 8. Compare rows by identifier because output order varies.
 
 ## 🧮 Verify the example
 
