@@ -1,14 +1,30 @@
-# Social Payment Parser
+<div align="center">
+  <h1>Social Payment Parser</h1>
+  <p><strong>🧾 Read a delimited payment file and write one total per social number.</strong></p>
+  <p>
+    <a href="#input-and-output">📥 Sample data</a> ·
+    <a href="#run">▶️ Run</a> ·
+    <a href="#implementation">🧩 Implementation</a> ·
+    <a href="https://github.com/Sunagatov/SocialPaymentParcer/issues">🐛 Issues</a>
+  </p>
+  <p>
+    <a href="src/main/java/com/zufar/socialpaymentparcer/App.java"><img alt="Java" src="https://img.shields.io/badge/Java-B45309?style=flat-square"></a>
+    <a href="pom.xml"><img alt="Maven" src="https://img.shields.io/badge/Maven-245CA6?style=flat-square"></a>
+  </p>
+  <p>
+    <a href="https://buymeacoffee.com/lucky_1uck">
+      <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+    </a>
+  </p>
+</div>
 
-A Java command-line utility that sums payment amounts by social number.
+> 🕰️ **2020 project.** The instructions use the original toolchain. Use an isolated local environment.
 
-> **Historical example · 2020.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+## 🧮 Verify the example
 
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
+The [sample input](#input-and-output) contains three rows but just two identifiers. The two payments for `123456` add up to **24**, while `123457` keeps its single payment of **8**. The output should therefore contain two rows with a combined total of **32**.
+
+Compare results by identifier because [the parser](src/main/java/com/zufar/socialpaymentparcer/App.java) uses a hash map. For a larger fixture, vary the number of unique identifiers separately from the number of rows to see what drives memory use.
 
 ## Input and output
 
